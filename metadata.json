@@ -1,0 +1,6 @@
+{
+  "name": "Digitec",
+  "description": "Precision print hardware engineering documentation, diagnostic dashboard, parts catalog, and interactive exploded-view assemblies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
